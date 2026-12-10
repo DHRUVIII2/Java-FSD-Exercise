@@ -1,32 +1,42 @@
 package com.training.user_registration.model;
 
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.index.Indexed;
+import org.springframework.data.mongodb.core.mapping.Document;
+
+@Document(collection = "users")
 public class User {
 
-    private Integer id;
+    @Id
+    private String id;
+
     private String firstName;
     private String lastName;
+
+    @Indexed(unique = true)
     private String email;
 
     // Store a BCrypt hash, never the original password.
     private String password;
 
     private String mobileNumber;
+    private Status status = Status.ACTIVE;
 
     public User() {
     }
 
-    public User(Integer id, String firstName, String lastName,
-                String email, String password, String mobileNumber) {
-        this.id = id;
+    public User(String firstName, String lastName, String email,
+                String password, String mobileNumber, Status status) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;
         this.password = password;
         this.mobileNumber = mobileNumber;
+        this.status = status != null ? status : Status.ACTIVE;
     }
 
-    public Integer getId() { return id; }
-    public void setId(Integer id) { this.id = id; }
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
 
     public String getFirstName() { return firstName; }
     public void setFirstName(String firstName) { this.firstName = firstName; }
@@ -42,4 +52,7 @@ public class User {
 
     public String getMobileNumber() { return mobileNumber; }
     public void setMobileNumber(String mobileNumber) { this.mobileNumber = mobileNumber; }
+
+    public Status getStatus() { return status; }
+    public void setStatus(Status status) { this.status = status; }
 }

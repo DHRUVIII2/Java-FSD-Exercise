@@ -1,6 +1,7 @@
 package com.training.employee_management.model;
 
 import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.index.Indexed;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.LocalDate;
@@ -14,8 +15,13 @@ public class Employee {
 
     private String firstName;
     private String lastName;
+
+    @Indexed(unique = true)
     private String email;
+
+    @Indexed(unique = true)
     private String mobileNumber;
+
     private LocalDate dateOfBirth;
     private String gender;
     private String department;

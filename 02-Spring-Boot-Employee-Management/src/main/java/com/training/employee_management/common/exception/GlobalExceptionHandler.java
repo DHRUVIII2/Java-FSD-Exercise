@@ -1,6 +1,7 @@
 package com.training.employee_management.common.exception;
 
 import com.training.employee_management.common.ApiErrorResponse;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -22,6 +23,11 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(DuplicateEmployeeException.class)
     public ResponseEntity<ApiErrorResponse> handleDuplicate(DuplicateEmployeeException ex) {
         return buildError(HttpStatus.CONFLICT, ex.getMessage(), Map.of());
+    }
+
+    @ExceptionHandler(DuplicateKeyException.class)
+    public ResponseEntity<ApiErrorResponse> handleDuplicateKey(DuplicateKeyException ex) {
+        return buildError(HttpStatus.CONFLICT, "An employee with this email or mobile number already exists", Map.of());
     }
 
     @ExceptionHandler(IllegalArgumentException.class)

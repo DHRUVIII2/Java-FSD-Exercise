@@ -66,8 +66,8 @@ public class EmployeeRequest {
     @Size(min = 10, max = 200, message = "Address must contain 10 to 200 characters")
     private String address;
 
-    // Defaults to ACTIVE; send INACTIVE or ACTIVE when updating an employee.
-    private Status status = Status.ACTIVE;
+    // Optional on update; preserves existing status when omitted.
+    private Status status;
 
     public String getFirstName() { return firstName; }
     public void setFirstName(String firstName) { this.firstName = firstName; }

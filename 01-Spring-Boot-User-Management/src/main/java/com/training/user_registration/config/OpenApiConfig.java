@@ -8,7 +8,7 @@ import org.springframework.context.annotation.Configuration;
 @OpenAPIDefinition(info = @Info(
         title = "User Registration API",
         version = "1.0",
-        description = "Beginner Spring Boot user registration and CRUD API"
+        description = "Spring Boot User Registration and CRUD REST API with MongoDB"
 ))
 public class OpenApiConfig {
 }
