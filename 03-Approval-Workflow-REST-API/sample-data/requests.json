@@ -1,0 +1,654 @@
+[
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f701" },
+    "requestNo": "REQ-2026-000001",
+    "title": "Cloud sandbox access for analytics",
+    "description": "Provision read-only staging sandbox access for quarterly reporting.",
+    "category": "IT",
+    "priority": "MEDIUM",
+    "status": "CLOSED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar" },
+    "submittedAt": { "$date": "2026-11-10T09:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-13T09:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+      "reason": "Access scope verified",
+      "at": { "$date": "2026-11-11T11:00:00Z" }
+    },
+    "closedAt": { "$date": "2026-11-12T10:00:00Z" },
+    "archived": true,
+    "archivedAt": { "$date": "2026-11-15T10:00:00Z" },
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-10T08:30:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-10T09:00:00Z" }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+        "remarks": "Access scope verified",
+        "at": { "$date": "2026-11-11T11:00:00Z" }
+      },
+      {
+        "action": "CLOSED",
+        "fromStatus": "APPROVED",
+        "toStatus": "CLOSED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f001" }, "name": "Priya Sharma", "role": "ADMIN" },
+        "remarks": "Request closed",
+        "at": { "$date": "2026-11-12T10:00:00Z" }
+      },
+      {
+        "action": "ARCHIVED",
+        "fromStatus": "CLOSED",
+        "toStatus": "CLOSED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f001" }, "name": "Priya Sharma", "role": "ADMIN" },
+        "remarks": "Request archived",
+        "at": { "$date": "2026-11-15T10:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-10T08:30:00Z" },
+    "updatedAt": { "$date": "2026-11-15T10:00:00Z" },
+    "version": 4
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f702" },
+    "requestNo": "REQ-2026-000002",
+    "title": "Ergonomic chair replacement",
+    "description": "Replace damaged chair at workstation B-14.",
+    "category": "PROCUREMENT",
+    "priority": "LOW",
+    "status": "APPROVED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer" },
+    "submittedAt": { "$date": "2026-11-18T10:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-21T10:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer", "role": "REVIEWER" },
+      "reason": "Within facilities budget",
+      "at": { "$date": "2026-11-19T12:00:00Z" }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-18T09:45:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-18T10:00:00Z" }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer", "role": "REVIEWER" },
+        "remarks": "Within facilities budget",
+        "at": { "$date": "2026-11-19T12:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-18T09:45:00Z" },
+    "updatedAt": { "$date": "2026-11-19T12:00:00Z" },
+    "version": 2
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f703" },
+    "requestNo": "REQ-2026-000003",
+    "title": "New laptop for data team",
+    "description": "16-inch workstation laptop for onboarding data analyst.",
+    "category": "IT",
+    "priority": "MEDIUM",
+    "status": "PENDING",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar" },
+    "submittedAt": { "$date": "2026-11-27T10:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-30T10:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-27T09:30:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-27T10:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-27T09:30:00Z" },
+    "updatedAt": { "$date": "2026-11-27T10:00:00Z" },
+    "version": 1
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f704" },
+    "requestNo": "REQ-2026-000004",
+    "title": "Annual training reimbursement",
+    "description": "Reimbursement for cloud architecture certification exam fee.",
+    "category": "HR",
+    "priority": "LOW",
+    "status": "DRAFT",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon" },
+    "assignedReviewer": null,
+    "submittedAt": null,
+    "sla": null,
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-26T15:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-26T15:00:00Z" },
+    "updatedAt": { "$date": "2026-11-26T15:00:00Z" },
+    "version": 0
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f705" },
+    "requestNo": "REQ-2026-000005",
+    "title": "Emergency production firewall rule",
+    "description": "Allow outbound webhook traffic to payment settlement gateway.",
+    "category": "IT",
+    "priority": "CRITICAL",
+    "status": "ESCALATED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar" },
+    "submittedAt": { "$date": "2026-11-20T08:00:00Z" },
+    "sla": {
+      "dueAt": { "$date": "2026-11-23T08:00:00Z" },
+      "breached": true,
+      "breachedAt": { "$date": "2026-11-23T08:05:00Z" }
+    },
+    "escalatedAt": { "$date": "2026-11-23T08:05:00Z" },
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-20T07:50:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-20T08:00:00Z" }
+      },
+      {
+        "action": "ESCALATED",
+        "fromStatus": "PENDING",
+        "toStatus": "ESCALATED",
+        "performedBy": { "userId": null, "name": "System SLA Monitor", "role": "SYSTEM" },
+        "remarks": "Automatic SLA escalation",
+        "at": { "$date": "2026-11-23T08:05:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-20T07:50:00Z" },
+    "updatedAt": { "$date": "2026-11-23T08:05:00Z" },
+    "version": 2
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f706" },
+    "requestNo": "REQ-2026-000006",
+    "title": "Q4 conference travel budget",
+    "description": "Flight and hotel booking for external developer summit.",
+    "category": "FINANCE",
+    "priority": "HIGH",
+    "status": "REJECTED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer" },
+    "submittedAt": { "$date": "2026-11-16T11:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-19T11:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "REJECTED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer", "role": "REVIEWER" },
+      "reason": "Non-essential travel frozen for Q4",
+      "at": { "$date": "2026-11-17T16:00:00Z" }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-16T10:40:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-16T11:00:00Z" }
+      },
+      {
+        "action": "REJECTED",
+        "fromStatus": "PENDING",
+        "toStatus": "REJECTED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer", "role": "REVIEWER" },
+        "remarks": "Non-essential travel frozen for Q4",
+        "at": { "$date": "2026-11-17T16:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-16T10:40:00Z" },
+    "updatedAt": { "$date": "2026-11-17T16:00:00Z" },
+    "version": 2
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f707" },
+    "requestNo": "REQ-2026-000007",
+    "title": "Duplicate stationery order",
+    "description": "Draft created in error and soft-deleted by owner.",
+    "category": "GENERAL",
+    "priority": "LOW",
+    "status": "DRAFT",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj" },
+    "assignedReviewer": null,
+    "submittedAt": null,
+    "sla": null,
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": true,
+    "deletedAt": { "$date": "2026-11-22T09:10:00Z" },
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-22T09:00:00Z" }
+      },
+      {
+        "action": "DELETED",
+        "fromStatus": "DRAFT",
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Request soft-deleted",
+        "at": { "$date": "2026-11-22T09:10:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-22T09:00:00Z" },
+    "updatedAt": { "$date": "2026-11-22T09:10:00Z" },
+    "version": 1
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f708" },
+    "requestNo": "REQ-2026-000008",
+    "title": "Team offsite catering proposal",
+    "description": "Draft catering quote for engineering planning workshop.",
+    "category": "GENERAL",
+    "priority": "LOW",
+    "status": "DRAFT",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair" },
+    "assignedReviewer": null,
+    "submittedAt": null,
+    "sla": null,
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-28T09:50:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-28T09:50:00Z" },
+    "updatedAt": { "$date": "2026-11-28T09:50:00Z" },
+    "version": 0
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f709" },
+    "requestNo": "REQ-2026-000009",
+    "title": "Vendor security assessment renewal",
+    "description": "Renew annual SaaS compliance subscription for HR portal.",
+    "category": "PROCUREMENT",
+    "priority": "HIGH",
+    "status": "PENDING",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer" },
+    "submittedAt": { "$date": "2026-11-28T08:30:00Z" },
+    "sla": { "dueAt": { "$date": "2026-12-01T08:30:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-28T08:15:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-28T08:30:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-28T08:15:00Z" },
+    "updatedAt": { "$date": "2026-11-28T08:30:00Z" },
+    "version": 1
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f710" },
+    "requestNo": "REQ-2026-000010",
+    "title": "Payroll audit export tool",
+    "description": "Enable encrypted CSV export module for finance payroll audit.",
+    "category": "FINANCE",
+    "priority": "HIGH",
+    "status": "CLOSED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar" },
+    "submittedAt": { "$date": "2026-11-12T10:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-15T10:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+      "reason": "Approved for audit window",
+      "at": { "$date": "2026-11-13T14:00:00Z" }
+    },
+    "closedAt": { "$date": "2026-11-14T09:00:00Z" },
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-12T09:45:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f005" }, "name": "Karthik Raj", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-12T10:00:00Z" }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+        "remarks": "Approved for audit window",
+        "at": { "$date": "2026-11-13T14:00:00Z" }
+      },
+      {
+        "action": "CLOSED",
+        "fromStatus": "APPROVED",
+        "toStatus": "CLOSED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f001" }, "name": "Priya Sharma", "role": "ADMIN" },
+        "remarks": "Request closed",
+        "at": { "$date": "2026-11-14T09:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-12T09:45:00Z" },
+    "updatedAt": { "$date": "2026-11-14T09:00:00Z" },
+    "version": 3
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f711" },
+    "requestNo": "REQ-2026-000011",
+    "title": "Onboarding background check batch",
+    "description": "Approve HR verification vendor batch for December hires.",
+    "category": "HR",
+    "priority": "MEDIUM",
+    "status": "APPROVED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer" },
+    "submittedAt": { "$date": "2026-11-24T11:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-27T11:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer", "role": "REVIEWER" },
+      "reason": "Cleared by HR compliance",
+      "at": { "$date": "2026-11-25T10:30:00Z" }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-24T10:30:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f004" }, "name": "Asha Nair", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-24T11:00:00Z" }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f003" }, "name": "Meena Iyer", "role": "REVIEWER" },
+        "remarks": "Cleared by HR compliance",
+        "at": { "$date": "2026-11-25T10:30:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-24T10:30:00Z" },
+    "updatedAt": { "$date": "2026-11-25T10:30:00Z" },
+    "version": 2
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f712" },
+    "requestNo": "REQ-2026-000012",
+    "title": "Additional staging GPU node",
+    "description": "Request extra GPU instance in staging cluster for benchmarking.",
+    "category": "IT",
+    "priority": "HIGH",
+    "status": "REJECTED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar" },
+    "submittedAt": { "$date": "2026-11-19T13:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-22T13:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "REJECTED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+      "reason": "Use shared benchmark pool",
+      "at": { "$date": "2026-11-20T15:00:00Z" }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-19T12:40:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-19T13:00:00Z" }
+      },
+      {
+        "action": "REJECTED",
+        "fromStatus": "PENDING",
+        "toStatus": "REJECTED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+        "remarks": "Use shared benchmark pool",
+        "at": { "$date": "2026-11-20T15:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-19T12:40:00Z" },
+    "updatedAt": { "$date": "2026-11-20T15:00:00Z" },
+    "version": 2
+  },
+  {
+    "_id": { "$oid": "6744c0a1f1a2b3c4d5e6f713" },
+    "requestNo": "REQ-2026-000013",
+    "title": "Office badge access extension",
+    "description": "Extend weekend building access for release support engineer.",
+    "category": "GENERAL",
+    "priority": "MEDIUM",
+    "status": "CLOSED",
+    "createdBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon" },
+    "assignedReviewer": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar" },
+    "submittedAt": { "$date": "2026-11-08T09:00:00Z" },
+    "sla": { "dueAt": { "$date": "2026-11-11T09:00:00Z" }, "breached": false, "breachedAt": null },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+      "reason": "Release schedule confirmed",
+      "at": { "$date": "2026-11-08T16:00:00Z" }
+    },
+    "closedAt": { "$date": "2026-11-09T11:00:00Z" },
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Request created",
+        "at": { "$date": "2026-11-08T08:45:00Z" }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f006" }, "name": "Divya Menon", "role": "USER" },
+        "remarks": "Submitted for approval",
+        "at": { "$date": "2026-11-08T09:00:00Z" }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f002" }, "name": "Ravi Kumar", "role": "REVIEWER" },
+        "remarks": "Release schedule confirmed",
+        "at": { "$date": "2026-11-08T16:00:00Z" }
+      },
+      {
+        "action": "CLOSED",
+        "fromStatus": "APPROVED",
+        "toStatus": "CLOSED",
+        "performedBy": { "userId": { "$oid": "6744b0a1f1a2b3c4d5e6f001" }, "name": "Priya Sharma", "role": "ADMIN" },
+        "remarks": "Request closed",
+        "at": { "$date": "2026-11-09T11:00:00Z" }
+      }
+    ],
+    "createdAt": { "$date": "2026-11-08T08:45:00Z" },
+    "updatedAt": { "$date": "2026-11-09T11:00:00Z" },
+    "version": 3
+  }
+]
